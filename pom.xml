@@ -5,7 +5,7 @@
     <groupId>com.example</groupId>
     <artifactId>toruszterf-pelda</artifactId>
     <version>1.0.0</version>
-    <name>Tórusz térfogata – példa</name>
+    <name>Tórusz térfogata</name>
 
     <properties>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
